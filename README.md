@@ -4,7 +4,7 @@ Sistema web de punto de venta para una tienda de mangas. Cobra con lector de có
 
 Proyecto final del Corte III de la materia **Aplicaciones Web**, Universidad Politécnica de Sinaloa (UPSIN), grupo TIID 4-1.
 
-![Punto de venta](capturas/punto-venta.png)
+![Punto de venta](punto-venta.png)
 
 ## Funciones
 
@@ -27,9 +27,10 @@ Proyecto final del Corte III de la materia **Aplicaciones Web**, Universidad Pol
 
 ## Cómo correrlo
 
-Necesitas **Node.js 22.13 o más nuevo**. Desde la carpeta del proyecto:
+Necesitas **Node.js 22.13 o más nuevo**. El código está en la carpeta `archivos`:
 
 ```
+cd archivos
 npm install
 npm run bd:crear
 npm start
@@ -50,9 +51,9 @@ Luego abre **http://localhost:3000** en Chrome o Edge.
 
 | Inicio de sesión | Ticket de 58 mm |
 |---|---|
-| ![Login](capturas/login.png) | ![Ticket](capturas/ticket.png) |
+| ![Login](login.png) | ![Ticket](ticket.png) |
 
-![Inicio del administrador](capturas/inicio-admin.png)
+![Inicio del administrador](inicio-admin.png)
 
 ## Equipo
 
@@ -63,4 +64,4 @@ Luego abre **http://localhost:3000** en Chrome o Edge.
 | Daniel Emilio Carranza Jáuregui | Pantallas del cajero |
 | Jesús Andrés Ángeles Gaviño | Pantallas del administrador |
 
-La documentación completa (requerimientos, módulos y modelo de la base de datos) está en `docs/PoManga.pdf`.
+La documentación completa (requerimientos, módulos y modelo de la base de datos) está en [PoManga.pdf](PoManga.pdf).
