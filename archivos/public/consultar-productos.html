@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PoManga · Consultar productos</title>
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/consultar-productos.css">
+</head>
+<body class="pagina-sistema">
+
+    <!-- Encabezado y menú: los dibuja js/menu.js según quién inició sesión -->
+    <header id="encabezado" class="encabezado"></header>
+    <nav id="menu" class="menu"></nav>
+
+    <main class="contenedor">
+
+        <h1 class="titulo-pagina">Consultar productos</h1>
+        <p class="subtitulo">Precios y existencias del catálogo (solo lectura).</p>
+
+        <!-- Búsqueda, filtros y orden -->
+        <form id="formBuscar" class="panel panel-filtros" autocomplete="off">
+            <div class="campo">
+                <label for="buscar">Buscar por código o nombre</label>
+                <input type="search" id="buscar" placeholder="Escanea o escribe...">
+            </div>
+
+            <div class="campo">
+                <label for="categoria">Filtrar por género</label>
+                <select id="categoria">
+                    <option value="">Todos los géneros</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="orden">Ordenar por</label>
+                <select id="orden">
+                    <option value="nombre">Nombre: A - Z</option>
+                    <option value="nombre_desc">Nombre: Z - A</option>
+                    <option value="precio">Precio: menor a mayor</option>
+                    <option value="precio_desc">Precio: mayor a menor</option>
+                    <option value="existencia">Más existencia primero</option>
+                </select>
+            </div>
+
+            <label class="casilla" for="conExistencia">
+                <input type="checkbox" id="conExistencia">
+                Solo con existencia
+            </label>
+        </form>
+
+        <!-- Tarjetas de productos (las dibuja js/consultar-productos.js) -->
+        <section id="rejilla" class="rejilla" aria-live="polite"></section>
+
+        <p id="avisoLista" class="aviso"></p>
+
+        <!-- Resultados y páginas -->
+        <div class="pie-lista">
+            <p id="textoResultados" class="texto-resultados"></p>
+
+            <div class="paginacion">
+                <button type="button" id="btnAnterior" class="btn btn-blanco">‹ Anterior</button>
+                <div id="numerosPagina" class="numeros-pagina"></div>
+                <button type="button" id="btnSiguiente" class="btn btn-blanco">Siguiente ›</button>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="js/sesion.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/consultar-productos.js"></script>
+</body>
+</html>

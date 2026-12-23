@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PoManga · Iniciar sesión</title>
+    <link rel="stylesheet" href="estilos/estilo.css">
+</head>
+<body class="pagina-login">
+
+    <main class="login">
+        <img src="imagenes/rat.png" alt="Logo de PoManga" class="login-logo">
+        <h1>PoManga</h1>
+        <p class="login-sub">Punto de venta</p>
+
+        <form id="formLogin" class="login-form">
+            <label for="usuario">Usuario</label>
+            <input type="text" id="usuario" autocomplete="username" required autofocus>
+
+            <label for="contrasena">Contraseña</label>
+            <input type="password" id="contrasena" autocomplete="current-password" required>
+
+            <p id="mensaje" class="login-mensaje"></p>
+
+            <button type="submit" id="btnEntrar">Entrar</button>
+        </form>
+    </main>
+
+    <script src="js/sesion.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
