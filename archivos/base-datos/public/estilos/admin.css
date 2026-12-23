@@ -1,0 +1,159 @@
+/* =====================================================================
+   PoManga - Inicio del administrador (inicio-admin.html)
+   Solo lo propio de esta página. Lo común está en estilo.css
+   ===================================================================== */
+
+/* ---------- Saludo ---------- */
+.saludo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.saludo .subtitulo {
+    margin-bottom: 0;
+}
+
+/* ---------- Tarjetas de números ---------- */
+.resumen {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.dato {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-left: 4px solid var(--naranja);
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.dato-titulo {
+    font-size: 13px;
+    color: var(--gris);
+}
+
+.dato-valor {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.dato-nota {
+    font-size: 12.5px;
+    color: var(--gris);
+}
+
+/* ---------- Dos columnas: accesos y lateral ---------- */
+.inicio-columnas {
+    display: grid;
+    grid-template-columns: 1.85fr 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+/* ---------- Accesos rápidos ---------- */
+.accesos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.acceso {
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    padding: 14px;
+    min-height: 112px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.15s;
+}
+
+.acceso:hover {
+    border-color: var(--naranja);
+    box-shadow: 0 4px 12px rgba(232, 137, 31, 0.2);
+    transform: translateY(-2px);
+}
+
+.acceso svg {
+    color: var(--naranja-oscuro);
+    margin-bottom: 8px;
+}
+
+.acceso strong {
+    font-size: 15px;
+}
+
+.acceso span {
+    font-size: 12px;
+    color: var(--gris);
+}
+
+/* ---------- Lo más vendido ---------- */
+.vendidos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.manga {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.manga img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+    background: #ddd;
+}
+
+.manga figcaption {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.precio {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--naranja-oscuro);
+}
+
+/* ---------- Pantallas chicas ---------- */
+@media (max-width: 900px) {
+    .resumen {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .inicio-columnas {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .accesos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+    .resumen,
+    .accesos {
+        grid-template-columns: 1fr;
+    }
+
+    .vendidos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
